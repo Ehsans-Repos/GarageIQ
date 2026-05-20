@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>GarageIQ - Saved Garages</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container-lowest": "#ffffff",
+                      "surface-tint": "#455f87",
+                      "on-secondary-fixed": "#001d36",
+                      "on-primary-fixed-variant": "#2d486d",
+                      "secondary": "#0b61a1",
+                      "secondary-fixed-dim": "#9ecaff",
+                      "surface-container-low": "#f4f3f7",
+                      "on-primary-container": "#8aa4cf",
+                      "on-tertiary-fixed-variant": "#60410c",
+                      "inverse-primary": "#adc8f5",
+                      "surface-variant": "#e3e2e6",
+                      "tertiary-fixed-dim": "#edbf7f",
+                      "on-secondary-fixed-variant": "#00497c",
+                      "on-primary-fixed": "#001c3b",
+                      "on-error-container": "#93000a",
+                      "on-primary": "#ffffff",
+                      "tertiary-container": "#503300",
+                      "inverse-on-surface": "#f1f0f4",
+                      "outline": "#74777f",
+                      "on-secondary": "#ffffff",
+                      "on-surface-variant": "#43474e",
+                      "primary": "#022448",
+                      "secondary-fixed": "#d1e4ff",
+                      "outline-variant": "#c4c6cf",
+                      "tertiary-fixed": "#ffddb2",
+                      "on-tertiary": "#ffffff",
+                      "on-error": "#ffffff",
+                      "surface-container-highest": "#e3e2e6",
+                      "surface-dim": "#dad9dd",
+                      "error-container": "#ffdad6",
+                      "primary-container": "#1e3a5f",
+                      "on-tertiary-fixed": "#291800",
+                      "background": "#faf9fc",
+                      "on-secondary-container": "#004a7d",
+                      "on-tertiary-container": "#c69b5f",
+                      "surface-container": "#eeedf1",
+                      "surface-bright": "#faf9fc",
+                      "surface": "#faf9fc",
+                      "error": "#ba1a1a",
+                      "inverse-surface": "#2f3033",
+                      "tertiary": "#341f00",
+                      "primary-fixed": "#d5e3ff",
+                      "on-surface": "#1a1c1e",
+                      "primary-fixed-dim": "#adc8f5",
+                      "secondary-container": "#7cbaff",
+                      "surface-container-high": "#e9e7eb",
+                      "on-background": "#1a1c1e"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "stack_md": "16px",
+                      "stack_sm": "8px",
+                      "container_margin": "16px",
+                      "gutter": "12px",
+                      "base": "4px",
+                      "stack_lg": "24px",
+                      "card_padding": "16px"
+              },
+              "fontFamily": {
+                      "body-md": ["Inter"],
+                      "label-sm": ["Inter"],
+                      "label-bold": ["Inter"],
+                      "body-lg": ["Inter"],
+                      "title-sm": ["Manrope"],
+                      "display-lg": ["Manrope"],
+                      "headline-md": ["Manrope"]
+              },
+              "fontSize": {
+                      "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                      "label-sm": ["11px", {"lineHeight": "14px", "fontWeight": "500"}],
+                      "label-bold": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "title-sm": ["18px", {"lineHeight": "24px", "fontWeight": "600"}],
+                      "display-lg": ["30px", {"lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "headline-md": ["22px", {"lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600"}]
+              }
+            },
+          },
+        }
+      </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-[#F5F5F5] min-h-screen text-on-surface font-body-md">
+<!-- Top AppBar -->
+<header class="fixed top-0 z-50 w-full bg-surface dark:bg-surface-dim shadow-[0px_4px_12px_rgba(0,0,0,0.04)] border-b border-outline-variant dark:border-outline">
+<div class="flex items-center justify-between px-container_margin h-16 w-full max-w-[375px] mx-auto">
+<div class="flex items-center gap-stack_sm">
+<button class="material-symbols-outlined text-primary dark:text-primary-fixed active:scale-95 transition-transform duration-200" data-icon="menu">menu</button>
+<h1 class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed tracking-tight">GarageIQ</h1>
+</div>
+<button class="material-symbols-outlined text-primary dark:text-primary-fixed active:scale-95 transition-transform duration-200" data-icon="search">search</button>
+</div>
+</header>
+<main class="pt-20 pb-24 px-container_margin max-w-[375px] mx-auto space-y-stack_md">
+<!-- Header with Count Badge -->
+<div class="flex items-center justify-between mb-stack_md">
+<h2 class="font-headline-md text-headline-md text-primary">Saved Garages</h2>
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full font-label-bold text-label-bold">3</span>
+</div>
+<!-- Saved Garage Cards -->
+<div class="space-y-stack_sm">
+<!-- Garage Card 1 -->
+<div class="bg-white rounded-xl p-card_padding border border-[#E0E0E0] shadow-[0px_4px_12px_rgba(0,0,0,0.04)] active:scale-[0.98] transition-transform duration-200">
+<div class="flex justify-between items-start">
+<div class="space-y-base">
+<h3 class="font-title-sm text-title-sm text-primary">Precision Auto Care</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]" data-icon="location_on">location_on</span> Al Quoz, Dubai
+                        </p>
+</div>
+<div class="flex items-center gap-1 bg-surface-container px-2 py-1 rounded-lg">
+<span class="material-symbols-outlined text-tertiary-container text-[14px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-bold text-label-bold text-on-surface">4.8</span>
+</div>
+</div>
+<div class="flex flex-wrap gap-2 mt-stack_sm">
+<span class="bg-secondary-fixed text-on-secondary-fixed px-2 py-0.5 rounded-lg font-label-bold text-[10px] uppercase tracking-wider">BMW Specialist</span>
+<span class="bg-surface-container-highest text-on-surface-variant px-2 py-0.5 rounded-lg font-label-bold text-[10px] uppercase tracking-wider">AC Pro</span>
+</div>
+<div class="flex justify-end gap-stack_sm mt-stack_sm pt-stack_sm border-t border-outline-variant">
+<button class="w-10 h-10 rounded-full flex items-center justify-center border-1.5 border-primary text-primary hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined" data-icon="call">call</span>
+</button>
+<button class="w-10 h-10 rounded-full flex items-center justify-center bg-[#25D366] text-white hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+</button>
+</div>
+</div>
+<!-- Garage Card 2 -->
+<div class="bg-white rounded-xl p-card_padding border border-[#E0E0E0] shadow-[0px_4px_12px_rgba(0,0,0,0.04)] active:scale-[0.98] transition-transform duration-200">
+<div class="flex justify-between items-start">
+<div class="space-y-base">
+<h3 class="font-title-sm text-title-sm text-primary">Elite German Motors</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]" data-icon="location_on">location_on</span> Jebel Ali, Dubai
+                        </p>
+</div>
+<div class="flex items-center gap-1 bg-surface-container px-2 py-1 rounded-lg">
+<span class="material-symbols-outlined text-tertiary-container text-[14px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-bold text-label-bold text-on-surface">4.9</span>
+</div>
+</div>
+<div class="flex flex-wrap gap-2 mt-stack_sm">
+<span class="bg-secondary-fixed text-on-secondary-fixed px-2 py-0.5 rounded-lg font-label-bold text-[10px] uppercase tracking-wider">Premium</span>
+<span class="bg-surface-container-highest text-on-surface-variant px-2 py-0.5 rounded-lg font-label-bold text-[10px] uppercase tracking-wider">Trusted</span>
+</div>
+<div class="flex justify-end gap-stack_sm mt-stack_sm pt-stack_sm border-t border-outline-variant">
+<button class="w-10 h-10 rounded-full flex items-center justify-center border-1.5 border-primary text-primary hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined" data-icon="call">call</span>
+</button>
+<button class="w-10 h-10 rounded-full flex items-center justify-center bg-[#25D366] text-white hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+</button>
+</div>
+</div>
+<!-- Garage Card 3 -->
+<div class="bg-white rounded-xl p-card_padding border border-[#E0E0E0] shadow-[0px_4px_12px_rgba(0,0,0,0.04)] active:scale-[0.98] transition-transform duration-200">
+<div class="flex justify-between items-start">
+<div class="space-y-base">
+<h3 class="font-title-sm text-title-sm text-primary">Star Performance</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]" data-icon="location_on">location_on</span> Sharjah Industrial
+                        </p>
+</div>
+<div class="flex items-center gap-1 bg-surface-container px-2 py-1 rounded-lg">
+<span class="material-symbols-outlined text-tertiary-container text-[14px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-bold text-label-bold text-on-surface">4.5</span>
+</div>
+</div>
+<div class="flex flex-wrap gap-2 mt-stack_sm">
+<span class="bg-secondary-fixed text-on-secondary-fixed px-2 py-0.5 rounded-lg font-label-bold text-[10px] uppercase tracking-wider">Engine Tune</span>
+<span class="bg-surface-container-highest text-on-surface-variant px-2 py-0.5 rounded-lg font-label-bold text-[10px] uppercase tracking-wider">Express Service</span>
+</div>
+<div class="flex justify-end gap-stack_sm mt-stack_sm pt-stack_sm border-t border-outline-variant">
+<button class="w-10 h-10 rounded-full flex items-center justify-center border-1.5 border-primary text-primary hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined" data-icon="call">call</span>
+</button>
+<button class="w-10 h-10 rounded-full flex items-center justify-center bg-[#25D366] text-white hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Empty State / Comparison Prompt -->
+<div class="mt-stack_lg pt-stack_lg">
+<div class="border-2 border-dashed border-outline-variant rounded-xl p-stack_lg flex flex-col items-center text-center bg-white/50">
+<div class="w-16 h-16 bg-surface-container rounded-full flex items-center justify-center mb-stack_md">
+<span class="material-symbols-outlined text-primary text-[32px]" data-icon="bookmark_add">bookmark_add</span>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-stack_md">Save garages to compare them later and find the best fit for your vehicle.</p>
+<button class="bg-[#2E75B6] text-white px-6 py-3 rounded-lg font-label-bold text-label-bold flex items-center gap-2 active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="search">search</span> Search New Garages
+                </button>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 w-full z-50 bg-surface dark:bg-surface-dim border-t border-outline-variant dark:border-outline shadow-[0px_-4px_12px_rgba(0,0,0,0.04)]">
+<div class="flex justify-around items-center w-full max-w-[375px] mx-auto py-2 px-2 pb-safe">
+<!-- Search Tab -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline px-4 py-1 hover:bg-surface-container-high dark:hover:bg-surface-variant transition-all active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+<span class="font-label-sm text-label-sm">Search</span>
+</a>
+<!-- Saved Tab (ACTIVE) -->
+<a class="flex flex-col items-center justify-center bg-secondary-container dark:bg-primary-container text-on-secondary-container dark:text-on-primary-container rounded-xl px-4 py-1 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="bookmark" style="font-variation-settings: 'FILL' 1;">bookmark</span>
+<span class="font-label-sm text-label-sm">Saved</span>
+</a>
+<!-- My Cars Tab -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline px-4 py-1 hover:bg-surface-container-high dark:hover:bg-surface-variant transition-all active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="directions_car">directions_car</span>
+<span class="font-label-sm text-label-sm">My Cars</span>
+</a>
+<!-- Profile Tab -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline px-4 py-1 hover:bg-surface-container-high dark:hover:bg-surface-variant transition-all active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-label-sm text-label-sm">Profile</span>
+</a>
+</div>
+</nav>
+</body></html>

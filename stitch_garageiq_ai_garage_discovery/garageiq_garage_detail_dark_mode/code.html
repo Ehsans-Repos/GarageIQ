@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-low": "#1a1c1e",
+                    "on-secondary": "#003258",
+                    "on-error-container": "#ffdad6",
+                    "on-background": "#e3e2e6",
+                    "tertiary": "#edbf7f",
+                    "inverse-primary": "#455f87",
+                    "surface-variant": "#343538",
+                    "on-secondary-fixed-variant": "#00497c",
+                    "inverse-surface": "#e3e2e6",
+                    "on-error": "#690005",
+                    "primary-fixed-dim": "#adc8f5",
+                    "on-surface-variant": "#c4c6cf",
+                    "surface-bright": "#38393c",
+                    "on-primary": "#133155",
+                    "error": "#ffb4ab",
+                    "background": "#121316",
+                    "secondary": "#9ecaff",
+                    "on-primary-container": "#8aa4cf",
+                    "on-tertiary-container": "#c69b5f",
+                    "primary": "#adc8f5",
+                    "error-container": "#93000a",
+                    "on-tertiary-fixed": "#291800",
+                    "tertiary-container": "#503300",
+                    "primary-fixed": "#d5e3ff",
+                    "secondary-fixed": "#d1e4ff",
+                    "on-tertiary-fixed-variant": "#60410c",
+                    "surface-dim": "#121316",
+                    "secondary-container": "#005c9b",
+                    "on-secondary-container": "#b2d4ff",
+                    "outline-variant": "#43474e",
+                    "surface-container-lowest": "#0d0e11",
+                    "surface": "#121316",
+                    "surface-container": "#1e2022",
+                    "on-primary-fixed": "#001c3b",
+                    "on-secondary-fixed": "#001d36",
+                    "tertiary-fixed": "#ffddb2",
+                    "primary-container": "#1e3a5f",
+                    "surface-container-high": "#292a2d",
+                    "on-primary-fixed-variant": "#2d486d",
+                    "surface-tint": "#adc8f5",
+                    "outline": "#8e9199",
+                    "tertiary-fixed-dim": "#edbf7f",
+                    "surface-container-highest": "#343538",
+                    "secondary-fixed-dim": "#9ecaff",
+                    "on-surface": "#e3e2e6",
+                    "on-tertiary": "#452b00",
+                    "inverse-on-surface": "#2f3033"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "16px",
+                    "sm": "8px",
+                    "xs": "4px",
+                    "unit": "4px",
+                    "lg": "24px",
+                    "md": "16px",
+                    "margin-desktop": "48px",
+                    "xl": "32px",
+                    "margin-mobile": "16px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Hanken Grotesk"],
+                    "body-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "headline-xl": ["Hanken Grotesk"],
+                    "label-sm": ["JetBrains Mono"],
+                    "body-sm": ["Inter"],
+                    "headline-md": ["Hanken Grotesk"],
+                    "label-md": ["JetBrains Mono"]
+            },
+            "fontSize": {
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-xl": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "500"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md antialiased pb-32">
+<!-- Top Navigation Bar -->
+<header class="bg-surface-container-low dark:bg-surface-container-low fixed top-0 w-full z-50 border-b border-outline-variant dark:border-outline-variant flex items-center justify-between px-margin-mobile md:px-margin-desktop h-16 w-full">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary" data-icon="arrow_back">arrow_back</span>
+<span class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed-dim">Precision EuroCare</span>
+</div>
+<div class="flex items-center gap-md">
+<button class="hover:bg-surface-container-high transition-colors p-sm rounded-full active:scale-95 duration-150">
+<span class="material-symbols-outlined text-primary" data-icon="share">share</span>
+</button>
+<button class="hover:bg-surface-container-high transition-colors p-sm rounded-full active:scale-95 duration-150">
+<span class="material-symbols-outlined text-primary" data-icon="favorite">favorite</span>
+</button>
+</div>
+</header>
+<main class="pt-20 px-margin-mobile md:px-margin-desktop max-w-7xl mx-auto space-y-lg">
+<!-- Hero Visual -->
+<section class="relative w-full h-[280px] md:h-[400px] rounded-xl overflow-hidden shadow-lg">
+<img class="w-full h-full object-cover" data-alt="A premium, clinical automotive workshop interior at night with focused LED task lighting illuminating a high-performance European sports car on a lift. The floor is polished dark grey concrete reflecting the cool blue and warm amber tones of the technician's workstation. The atmosphere is professional, technical, and high-end, utilizing a deep navy and slate grey palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhQ4p7M0GDsvwFcezTW6dIobAzW_MMrXBqhIse1nBLJG-ZekfOe4XRPOXxIhpGvwlXasxpl7H9x7lO7fOivF4RGwuBWqhguAJW33tkgVaEBb08RSIr09n5-EloQ2I-SD95mG22aavBQrNU_Bex9DccspcQZxnUMt2TJ7QPgzagE7bqmeDUEl3MpPDzGnvv5EC2gI7VXUjcZT-szJkn7AeLV2Mm7rUWzQOJfZZha7VmryhaVQca5twC0PKGd1fCVKmoYIIyWxzXZegr"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background/80 to-transparent"></div>
+<div class="absolute bottom-md left-md">
+<div class="bg-primary-container text-on-primary-container px-sm py-xs rounded flex items-center gap-xs font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]" data-icon="verified" style="font-variation-settings: 'FILL' 1;">verified</span>
+                    CERTIFIED MASTER SHOP
+                </div>
+</div>
+</section>
+<!-- Trust Snapshot Dashboard -->
+<section class="grid grid-cols-3 gap-sm md:gap-md">
+<div class="bg-surface-container rounded-xl p-md border border-outline-variant/30 flex flex-col items-center text-center">
+<span class="text-label-sm font-label-sm text-on-surface-variant mb-xs">Trust</span>
+<div class="flex items-center gap-xs">
+<div class="w-3 h-3 rounded-full bg-green-500 shadow-[0_0_8px_rgba(34,197,94,0.6)]"></div>
+<span class="font-headline-md text-headline-md text-primary">High</span>
+</div>
+</div>
+<div class="bg-surface-container rounded-xl p-md border border-outline-variant/30 flex flex-col items-center text-center">
+<span class="text-label-sm font-label-sm text-on-surface-variant mb-xs">Price</span>
+<div class="flex items-center gap-xs">
+<div class="w-3 h-3 rounded-full bg-tertiary shadow-[0_0_8px_rgba(237,191,127,0.6)]"></div>
+<span class="font-headline-md text-headline-md text-primary">Premium</span>
+</div>
+</div>
+<div class="bg-surface-container rounded-xl p-md border border-outline-variant/30 flex flex-col items-center text-center">
+<span class="text-label-sm font-label-sm text-on-surface-variant mb-xs">Speed</span>
+<div class="flex items-center gap-xs">
+<div class="w-3 h-3 rounded-full bg-secondary shadow-[0_0_8px_rgba(158,202,255,0.6)]"></div>
+<span class="font-headline-md text-headline-md text-primary">Medium</span>
+</div>
+</div>
+</section>
+<!-- Bento Layout Details -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-md">
+<!-- Main Content Area -->
+<div class="md:col-span-8 space-y-md">
+<!-- Brand Specialists -->
+<section class="bg-surface-container p-lg rounded-xl border border-outline-variant/30">
+<h3 class="font-label-md text-label-md text-on-surface-variant uppercase mb-md">Brand Specialists</h3>
+<div class="flex flex-wrap gap-xl items-center opacity-80 filter grayscale hover:grayscale-0 transition-all">
+<img class="h-12 w-auto object-contain" data-alt="High contrast, technical black and white minimalist logo of a luxury German automotive brand, centered on a clean dark grey background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBD9JkrFMUqY-sKwrzflRN2WIQjmyFwbkk52qlOnfK0nYnAPHl8taRrwDIjMhmMtwbI_A6afOloYzTYnO3gL3visfwi-AVEH_qPkLDmEgynBSKbb5bKW_PXbcJ9zPtuWYUI-iwGx5u6G9dt9x5Fn1fZFeYNP4qouTCsSeY7DsN1Yf3MfVvAg2BLwKBcKsEYS6CnK1by0-Qs0yc3N6jrFBzSqGaHuorFKmmvnsIetScsJK1KxoGdXDg8mFPWPbUxJDjSjP-2EbiqVrl9"/>
+<img class="h-10 w-auto object-contain" data-alt="Technical monochrome logo of a high-performance British sports car manufacturer, emphasizing precision engineering and premium heritage on a slate background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYc7sd4oLXhyiZifCVacphT3i1enQH-9hydrDxHGi4RAMfR2rNMXlXhjhC2FuZlymyF0iFA3pu5m9jbVXoZ_E0DBoEWp1SYMu2hc7vuoW2orpUyAINa2CchY77X-foPH2ZPwze3q7uRC7N-anmiO5GtBJddkVWeSADakj7fBp-oOfOM_Rr_SWf_YX53QwMkgUohx0qf8janycfsKu_AoKL21zKN9CchEdzbORx_spUjrk842479S0gsTUvu9g_VG4iV6GK5cce3LpS"/>
+<img class="h-10 w-auto object-contain" data-alt="Minimalist luxury car brand logo focusing on symmetry and technical sophistication, displayed in a high-key metallic finish against a dark navy field." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzDE4OPI57AWB1q8KOrqgi5OpvdD67mSza5Mj5MFVybbV4GMEj2qpMWYvgq_dIywXAw9PIm5PeBSiJOLR-0O7nugB_o7igv5edGsYSLX46D6_EABITj32mWsq6EvVYsxzp2RRvOSthMsItIOhRuWZrUi7Z5U1lolCkqA9DesEQ4BjR2nQUHBL6eBjSGjnN5WJM-pT_PGPqpa1S7UmA-UyyDgxx2h-UAoz2bysmY0TPDFfjL4q1dMYl_-tov1xoqtWYUrUkOyueU66-"/>
+<img class="h-12 w-auto object-contain" data-alt="Sleek, modern automotive manufacturer logo rendered in a titanium finish, showcasing advanced technology and engineering excellence for the European market." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdlFyKOaLpn00q8SErcKo0JWMcXi_KNIuDc-eBSgHAx5U82n98tUj3gf55c5ScUOrMZ6XZN_-qLqqlxf-HfpfbBZoqQjXAQtwX7M7I_YPES-EUS4RsoresfWPDi-zbb7uh_Xke6S_h8h2T6bhy84rI0OVWsq4f3DI5ArB4RUgSQTM6N6x04wvq0dq_K36uesQQpVIWsgxCNBDpbOQFamBhpqJXpQT1Af86wyf4rOFWsBJpZesRVBRz0WVXIWpOQgJb6IbUSOkSfAFJ"/>
+</div>
+</section>
+<!-- Best For Section -->
+<section class="bg-surface-container p-lg rounded-xl border border-outline-variant/30">
+<h3 class="font-label-md text-label-md text-on-surface-variant uppercase mb-md">Best for</h3>
+<div class="flex flex-wrap gap-sm">
+<span class="bg-primary-container text-on-primary-container px-md py-sm rounded-full font-label-md text-label-md flex items-center gap-xs">
+<span class="material-symbols-outlined text-[18px]" data-icon="settings_input_component">settings_input_component</span>
+                            Complex ECU Tuning
+                        </span>
+<span class="bg-primary-container text-on-primary-container px-md py-sm rounded-full font-label-md text-label-md flex items-center gap-xs">
+<span class="material-symbols-outlined text-[18px]" data-icon="oil_barrel">oil_barrel</span>
+                            Synthetic Performance Service
+                        </span>
+<span class="bg-primary-container text-on-primary-container px-md py-sm rounded-full font-label-md text-label-md flex items-center gap-xs">
+<span class="material-symbols-outlined text-[18px]" data-icon="precision_manufacturing">precision_manufacturing</span>
+                            Transmission Overhaul
+                        </span>
+<span class="bg-primary-container text-on-primary-container px-md py-sm rounded-full font-label-md text-label-md flex items-center gap-xs">
+<span class="material-symbols-outlined text-[18px]" data-icon="tire_repair">tire_repair</span>
+                            Track-Day Prep
+                        </span>
+</div>
+</section>
+</div>
+<!-- Sidebar Info Area -->
+<div class="md:col-span-4 space-y-md">
+<section class="bg-surface-container p-lg rounded-xl border border-outline-variant/30">
+<h3 class="font-label-md text-label-md text-on-surface-variant uppercase mb-md">Operating Hours</h3>
+<ul class="space-y-sm font-body-sm text-body-sm">
+<li class="flex justify-between">
+<span class="text-on-surface-variant">Mon - Fri</span>
+<span class="text-on-surface">08:00 - 19:00</span>
+</li>
+<li class="flex justify-between">
+<span class="text-on-surface-variant">Saturday</span>
+<span class="text-on-surface">09:00 - 15:00</span>
+</li>
+<li class="flex justify-between font-bold text-error">
+<span class="">Sunday</span>
+<span class="">Closed</span>
+</li>
+</ul>
+</section>
+<section class="bg-surface-container p-lg rounded-xl border border-outline-variant/30">
+<h3 class="font-label-md text-label-md text-on-surface-variant uppercase mb-md">Location</h3>
+<div class="h-32 bg-surface-container-highest rounded-lg mb-md overflow-hidden relative">
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="location_on">location_on</span>
+</div>
+<img class="w-full h-full object-cover opacity-40" data-alt="A stylized satellite map view of a modern industrial district with clean geometric street layouts, rendered in a dark navy and charcoal grayscale palette with bright primary blue highlights for points of interest." data-location="Stuttgart" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9n3UqcECz19I24-HlcHYmu4w6kqbjXne1DQfEHcyythD1SxYUDGfEp3rmwRDfRa3f2j3BCg2Dk19O4R4RXAMbLCQfMRQoHwF13r51dZISEvu5ImNmsdnRBMxeNOg9ibkwEi57vpnPynxBj9gt_8VlQW9hTsEB-zxwXazRzXxpPR-oq3mMCvPug0RLnBEbJLf_eXkpvGo2YIbb2I9RYOYDZGehSUDNrwW9pvyOUgudfjemSnekzy7vXYkiARWAV17xH0T4aUo3-T3Y"/>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface">127 Industrial Parkway, Suite 400<br/>North Engineering Zone</p>
+</section>
+</div>
+</div>
+</main>
+<!-- Sticky Bottom Bar -->
+<footer class="fixed bottom-0 left-0 right-0 z-50 bg-surface-container-low border-t border-outline-variant shadow-[0_-12px_24px_rgba(0,0,0,0.4)] px-margin-mobile py-md md:px-margin-desktop">
+<div class="max-w-7xl mx-auto flex flex-col sm:flex-row gap-md">
+<button class="flex-1 bg-primary-container text-white h-14 rounded-xl flex items-center justify-center gap-sm font-headline-md active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="call">call</span>
+                Call Garage
+            </button>
+<button class="flex-1 border-2 border-[#25D366] text-[#25D366] h-14 rounded-xl flex items-center justify-center gap-sm font-headline-md active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+                WhatsApp
+            </button>
+</div>
+</footer>
+</body></html>

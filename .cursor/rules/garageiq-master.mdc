@@ -1,0 +1,14 @@
+---
+description: GarageIQ master spec index — read before every task
+alwaysApply: true
+---
+
+# GarageIQ specification context
+
+At the start of **every** task:
+
+1. Read [GarageIQ_MASTER.md](../../GarageIQ_MASTER.md) at the repo root.
+2. Follow its routing table to open the relevant canonical specs (8 files linked from the master doc).
+3. Treat those specs as source of truth; prefer PRD for product scope, SAD for architecture, API+DBS for contracts.
+
+Do not implement post-MVP items (monetisation, garage portal, native app, public admin) unless the user explicitly requests them.

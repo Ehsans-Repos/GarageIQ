@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>GarageIQ - Search Results</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .font-headline-lg { font-family: 'Hanken Grotesk', sans-serif; }
+        .font-headline-md { font-family: 'Hanken Grotesk', sans-serif; }
+        .font-label-md { font-family: 'JetBrains Mono', sans-serif; }
+        .font-label-sm { font-family: 'JetBrains Mono', sans-serif; }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-low": "#1a1c1e",
+                        "on-secondary": "#003258",
+                        "on-error-container": "#ffdad6",
+                        "on-background": "#e3e2e6",
+                        "tertiary": "#edbf7f",
+                        "inverse-primary": "#455f87",
+                        "surface-variant": "#343538",
+                        "on-secondary-fixed-variant": "#00497c",
+                        "inverse-surface": "#e3e2e6",
+                        "on-error": "#690005",
+                        "primary-fixed-dim": "#adc8f5",
+                        "on-surface-variant": "#c4c6cf",
+                        "surface-bright": "#38393c",
+                        "on-primary": "#133155",
+                        "error": "#ffb4ab",
+                        "background": "#121316",
+                        "secondary": "#9ecaff",
+                        "on-primary-container": "#8aa4cf",
+                        "on-tertiary-container": "#c69b5f",
+                        "primary": "#adc8f5",
+                        "error-container": "#93000a",
+                        "on-tertiary-fixed": "#291800",
+                        "tertiary-container": "#503300",
+                        "primary-fixed": "#d5e3ff",
+                        "secondary-fixed": "#d1e4ff",
+                        "on-tertiary-fixed-variant": "#60410c",
+                        "surface-dim": "#121316",
+                        "secondary-container": "#005c9b",
+                        "on-secondary-container": "#b2d4ff",
+                        "outline-variant": "#43474e",
+                        "surface-container-lowest": "#0d0e11",
+                        "surface": "#121316",
+                        "surface-container": "#1e2022",
+                        "on-primary-fixed": "#001c3b",
+                        "on-secondary-fixed": "#001d36",
+                        "tertiary-fixed": "#ffddb2",
+                        "primary-container": "#1e3a5f",
+                        "surface-container-high": "#292a2d",
+                        "on-primary-fixed-variant": "#2d486d",
+                        "surface-tint": "#adc8f5",
+                        "outline": "#8e9199",
+                        "tertiary-fixed-dim": "#edbf7f",
+                        "surface-container-highest": "#343538",
+                        "secondary-fixed-dim": "#9ecaff",
+                        "on-surface": "#e3e2e6",
+                        "on-tertiary": "#452b00",
+                        "inverse-on-surface": "#2f3033"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "16px",
+                        "sm": "8px",
+                        "xs": "4px",
+                        "unit": "4px",
+                        "lg": "24px",
+                        "md": "16px",
+                        "margin-desktop": "48px",
+                        "xl": "32px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Hanken Grotesk"],
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-xl": ["Hanken Grotesk"],
+                        "label-sm": ["JetBrains Mono"],
+                        "body-sm": ["Inter"],
+                        "headline-md": ["Hanken Grotesk"],
+                        "label-md": ["JetBrains Mono"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-xl": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                        "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "500"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="bg-surface-container-low fixed top-0 w-full z-50 border-b border-outline-variant flex items-center justify-between px-margin-mobile md:px-margin-desktop h-16 w-full">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary" data-icon="settings_suggest">settings_suggest</span>
+<h1 class="font-headline-lg text-headline-lg font-bold text-primary">GarageIQ</h1>
+</div>
+<div class="flex items-center gap-md">
+<button class="material-symbols-outlined text-on-surface-variant hover:bg-surface-container-high transition-colors active:scale-95 p-2 rounded-full" data-icon="search">search</button>
+</div>
+</header>
+<main class="mt-16 px-margin-mobile md:px-margin-desktop pt-md">
+<!-- Search Input State (Read Only for Results Page) -->
+<div class="bg-surface-container rounded-xl p-md border border-outline-variant flex items-center gap-md mb-lg">
+<span class="material-symbols-outlined text-primary" data-icon="search">search</span>
+<div class="flex-1">
+<span class="text-on-surface block font-label-sm">Searching for</span>
+<span class="text-primary font-headline-md block">BMW AC repair Al Quoz</span>
+</div>
+<button class="bg-primary-container text-on-primary-container p-sm rounded-lg hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined" data-icon="tune">tune</span>
+</button>
+</div>
+<!-- Filter Pills -->
+<div class="flex flex-wrap gap-sm mb-xl overflow-x-auto pb-xs">
+<button class="bg-secondary-container text-on-secondary-container px-md py-sm rounded-full font-label-md flex items-center gap-xs">Area <span class="material-symbols-outlined text-[18px]" data-icon="expand_more">expand_more</span></button>
+<button class="bg-surface-container-highest text-on-surface px-md py-sm rounded-full font-label-md flex items-center gap-xs">Service <span class="material-symbols-outlined text-[18px]" data-icon="expand_more">expand_more</span></button>
+<button class="bg-surface-container-highest text-on-surface px-md py-sm rounded-full font-label-md flex items-center gap-xs">Brand <span class="material-symbols-outlined text-[18px]" data-icon="expand_more">expand_more</span></button>
+<button class="bg-surface-container-highest text-on-surface px-md py-sm rounded-full font-label-md flex items-center gap-xs">Price <span class="material-symbols-outlined text-[18px]" data-icon="expand_more">expand_more</span></button>
+<button class="bg-surface-container-highest text-on-surface px-md py-sm rounded-full font-label-md flex items-center gap-xs">Rating <span class="material-symbols-outlined text-[18px]" data-icon="expand_more">expand_more</span></button>
+</div>
+<!-- Result Header -->
+<div class="flex justify-between items-end mb-md">
+<h2 class="font-headline-md text-on-surface">34 garages in Al Quoz for BMW AC</h2>
+<span class="font-label-sm text-on-surface-variant">Sorted by: Relevance</span>
+</div>
+<!-- Search Results Grid -->
+<div class="grid grid-cols-1 md:grid-cols-1 gap-md">
+<!-- Result Card: Featured -->
+<div class="bg-surface-container hover:bg-surface-container-high transition-colors rounded-xl overflow-hidden border-l-4 border-primary flex flex-col md:flex-row shadow-sm">
+<div class="w-full md:w-64 h-48 md:h-auto shrink-0 relative">
+<img class="w-full h-full object-cover" data-alt="A professional automotive service bay specializing in high-performance German vehicles. The scene features a clean, organized workshop with multiple BMW cars on hydraulic lifts. The lighting is crisp and blue-toned, emphasizing the technical and modern atmosphere of the facility. The overall style is high-end corporate with deep navy shadows and sharp metallic highlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB66zbLwa5-6_FlsIC09hz3U13zxiqCz6nN10iuhQE1CPMsdI040f_vvhDEqpD3_5ifJqrMeE471R9boBUlrjHV33MFXc6UHS98SVU_jM_Sd9caeAhIhJg7EcIUVh042bv1ae-Mb9OEJRVb6N_zkOXGrPjQt4Zht38yZ0eoQGz8UjZ_YtvVkoDhKa0gQqoB8Ue6i7uenSPYIq5rp-10QyfykRQeTYeMVlImTGHHfM-2T_qTfhQ2nQHvhwEEd_ZVtC9H4CqMQqXJ6gh4"/>
+<div class="absolute top-sm left-sm bg-primary text-on-primary px-sm py-xs rounded font-label-sm">VERIFIED</div>
+</div>
+<div class="p-lg flex-1 flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="font-headline-md text-primary">German Experts Auto Services</h3>
+<div class="flex items-center gap-xs text-tertiary">
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+<span class="font-label-md">4.9 (1.2k)</span>
+</div>
+</div>
+<p class="text-on-surface-variant font-body-sm mt-xs">Al Quoz Industrial 3, Dubai</p>
+<p class="italic text-on-surface-variant font-body-sm mt-md font-light leading-relaxed">"AI Insight: Specialized BMW AC diagnostics center. Users report 15% lower costs than dealerships with identical OEM parts and certified technicians."</p>
+</div>
+<div class="mt-lg flex items-center justify-between">
+<div class="flex gap-sm">
+<span class="bg-surface-container-highest px-sm py-xs rounded text-secondary font-label-sm border border-outline-variant">AC Service</span>
+<span class="bg-surface-container-highest px-sm py-xs rounded text-secondary font-label-sm border border-outline-variant">BMW Certified</span>
+</div>
+<button class="bg-primary-container text-on-primary-container px-lg py-sm rounded-lg font-label-md hover:bg-surface-container-high transition-colors">Book Service</button>
+</div>
+</div>
+</div>
+<!-- Result Card: Munich Motor Works (Limited Data) -->
+<div class="bg-surface-container hover:bg-surface-container-high transition-colors rounded-xl overflow-hidden border-l-4 border-tertiary flex flex-col md:flex-row shadow-sm opacity-90">
+<div class="w-full md:w-64 h-48 md:h-auto shrink-0 relative grayscale contrast-125">
+<img class="w-full h-full object-cover" data-alt="A gritty but focused view of an automotive engine component with intricate metallic details. The lighting is moody and amber-tinged, suggesting a workshop environment with limited data available. The composition focuses on mechanical precision and high-contrast textures against a dark navy background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBD9FQXt0gvolvL0cxQOBDLK_ATbNiI254Fj_eaWhWY_2RbZG3dLlY2WM-Y0-gIi_xCwpSAtXpRf0YqCxt0wm6mWq8JyosPYd_BRAnLUsuFyMdABQGvwbtXyGH05YhwBP5u1OheVg1kGYRmv8_xY2PWsnSMu4aouASjxpqciMkNCT65tlnZOjt2WlPdh45vr53JGXAoIWlHDo5m999lw5gbETKleyveRIO5lcMh9vwizA4aOZ9P4yqRRLiipjFvUJH8GwBDi8Xt72we"/>
+<div class="absolute inset-0 bg-surface/40 flex items-center justify-center p-md">
+<span class="bg-tertiary-container text-on-tertiary-container px-md py-sm rounded-full font-label-sm border border-tertiary flex items-center gap-xs">
+<span class="material-symbols-outlined text-[16px]" data-icon="report">report</span> Limited data
+                         </span>
+</div>
+</div>
+<div class="p-lg flex-1 flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="font-headline-md text-tertiary">Munich Motor Works</h3>
+<div class="flex items-center gap-xs text-on-surface-variant">
+<span class="material-symbols-outlined" data-icon="star">star</span>
+<span class="font-label-md">N/A</span>
+</div>
+</div>
+<p class="text-on-surface-variant font-body-sm mt-xs">Al Quoz Industrial 1, Dubai</p>
+<p class="italic text-on-surface-variant font-body-sm mt-md font-light leading-relaxed">"AI Insight: This workshop has specialized BMW machinery but recent review volume is too low for a reliable reliability score. Exercise caution and verify quotes."</p>
+</div>
+<div class="mt-lg flex items-center justify-between">
+<div class="flex gap-sm">
+<span class="bg-surface-container-highest px-sm py-xs rounded text-on-surface-variant font-label-sm border border-outline-variant">BMW</span>
+<span class="bg-surface-container-highest px-sm py-xs rounded text-on-surface-variant font-label-sm border border-outline-variant">Cooling System</span>
+</div>
+<button class="outline outline-1 outline-tertiary text-tertiary px-lg py-sm rounded-lg font-label-md hover:bg-tertiary-container transition-colors">Request Quote</button>
+</div>
+</div>
+</div>
+<!-- Result Card: Regular -->
+<div class="bg-surface-container hover:bg-surface-container-high transition-colors rounded-xl overflow-hidden border-l-4 border-outline-variant flex flex-col md:flex-row shadow-sm">
+<div class="w-full md:w-64 h-48 md:h-auto shrink-0 relative">
+<img class="w-full h-full object-cover" data-alt="A macro shot of a car dashboard's air conditioning vents in a modern luxury vehicle. The image is crisp, showing fine textures of leather and metallic accents. The lighting is cool and sophisticated, predominantly dark navy with silver highlights, reflecting a professional high-tech car maintenance theme." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-_WZ1rRhKzmCfLNDZfxNvGPSHv246g9uo7aUZWXgyTUW67v4bhRLh8tK_KZH7X9GGqAgfs5K9Dg2wagA3M1QDtmeRcJjTJ5KeLvjkd36wpimxrkU3pJ68rKfTtNKkVbq9hjZCapIMCoaIUOfMwQf6KJIUX5s0p0BP1Y3cuFSN68Dq1_sENWsYrv8FZBXz2CF1JpEMDXfcAk3pojNQ8jcA0ZdY_QAI6qn2ri_TYG6QndXHtk6avUXXcZcLPBBqtd8jCfbUXMjk7VEN"/>
+</div>
+<div class="p-lg flex-1 flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="font-headline-md text-on-surface">Auto Haus Dubai</h3>
+<div class="flex items-center gap-xs text-tertiary">
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+<span class="font-label-md">4.5 (342)</span>
+</div>
+</div>
+<p class="text-on-surface-variant font-body-sm mt-xs">Al Quoz Industrial 2, Dubai</p>
+<p class="italic text-on-surface-variant font-body-sm mt-md font-light leading-relaxed">"AI Insight: Consistent high ratings for AC recharge and compressor replacement. Competitive pricing for BMW E90 and F30 series models."</p>
+</div>
+<div class="mt-lg flex items-center justify-between">
+<div class="flex gap-sm">
+<span class="bg-surface-container-highest px-sm py-xs rounded text-on-surface-variant font-label-sm border border-outline-variant">Quick Turnaround</span>
+</div>
+<button class="bg-primary-container text-on-primary-container px-lg py-sm rounded-lg font-label-md hover:bg-surface-container-high transition-colors">Book Service</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="bg-surface-container-low fixed bottom-0 w-full z-50 rounded-t-xl border-t border-outline-variant flex justify-around items-center h-20 w-full px-sm">
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-4 py-1 active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+<span class="font-label-md">Search</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:text-primary transition-colors active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="bookmark">bookmark</span>
+<span class="font-label-md">Saved</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:text-primary transition-colors active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="directions_car">directions_car</span>
+<span class="font-label-md">My Cars</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:text-primary transition-colors active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-label-md">Profile</span>
+</a>
+</nav>
+</body></html>

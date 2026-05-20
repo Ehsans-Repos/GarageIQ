@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Onboarding - Service Preferences</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@600;700&amp;family=Inter:wght@400&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                            "on-secondary-fixed-variant": "#00497c",
+                            "primary-fixed": "#d5e3ff",
+                            "surface-container": "#1e2022",
+                            "on-primary-fixed-variant": "#2d486d",
+                            "tertiary-fixed-dim": "#edbf7f",
+                            "on-tertiary": "#452b00",
+                            "surface-variant": "#343538",
+                            "secondary-container": "#005c9b",
+                            "surface-container-lowest": "#0d0e11",
+                            "tertiary-container": "#503300",
+                            "surface-bright": "#38393c",
+                            "tertiary": "#edbf7f",
+                            "on-surface-variant": "#c4c6cf",
+                            "on-secondary-fixed": "#001d36",
+                            "outline-variant": "#43474e",
+                            "on-primary-container": "#8aa4cf",
+                            "primary-fixed-dim": "#adc8f5",
+                            "on-primary-fixed": "#001c3b",
+                            "secondary-fixed": "#d1e4ff",
+                            "primary-container": "#1e3a5f",
+                            "surface-container-high": "#292a2d",
+                            "on-surface": "#e3e2e6",
+                            "on-background": "#e3e2e6",
+                            "inverse-primary": "#455f87",
+                            "error-container": "#93000a",
+                            "on-tertiary-fixed": "#291800",
+                            "inverse-surface": "#e3e2e6",
+                            "surface-container-low": "#1a1c1e",
+                            "on-error": "#690005",
+                            "on-tertiary-container": "#c69b5f",
+                            "on-error-container": "#ffdad6",
+                            "surface": "#121316",
+                            "on-secondary-container": "#b2d4ff",
+                            "outline": "#8e9199",
+                            "surface-dim": "#121316",
+                            "primary": "#adc8f5",
+                            "tertiary-fixed": "#ffddb2",
+                            "inverse-on-surface": "#2f3033",
+                            "on-tertiary-fixed-variant": "#60410c",
+                            "surface-container-highest": "#343538",
+                            "secondary-fixed-dim": "#9ecaff",
+                            "secondary": "#9ecaff",
+                            "on-primary": "#133155",
+                            "background": "#121316",
+                            "surface-tint": "#adc8f5",
+                            "on-secondary": "#003258",
+                            "error": "#ffb4ab"
+                    },
+                    "borderRadius": {
+                            "DEFAULT": "0.25rem",
+                            "lg": "0.5rem",
+                            "xl": "0.75rem",
+                            "full": "9999px"
+                    },
+                    "spacing": {
+                            "xl": "32px",
+                            "xs": "4px",
+                            "md": "16px",
+                            "sm": "8px",
+                            "lg": "24px",
+                            "gutter": "16px",
+                            "margin-desktop": "48px",
+                            "unit": "4px",
+                            "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                            "headline-xl": ["Hanken Grotesk"],
+                            "body-lg": ["Inter"],
+                            "label-md": ["JetBrains Mono"],
+                            "headline-lg": ["Hanken Grotesk"],
+                            "body-md": ["Inter"],
+                            "label-sm": ["JetBrains Mono"],
+                            "headline-md": ["Hanken Grotesk"],
+                            "body-sm": ["Inter"]
+                    },
+                    "fontSize": {
+                            "headline-xl": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                            "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                            "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                            "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                            "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                            "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                            "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                            "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.filled {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- Progress Header -->
+<header class="w-full pt-margin-desktop pb-lg px-margin-mobile md:px-margin-desktop max-w-4xl mx-auto flex flex-col gap-sm">
+<div class="flex items-center gap-sm mb-lg">
+<span class="h-2 flex-1 rounded-full bg-primary"></span>
+<span class="h-2 flex-1 rounded-full bg-primary"></span>
+<span class="h-2 flex-1 rounded-full bg-primary relative overflow-hidden">
+<span class="absolute inset-0 bg-white/20"></span>
+</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-primary">What can we help with?</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Select services to personalize your experience.</p>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 w-full px-margin-mobile md:px-margin-desktop max-w-4xl mx-auto pb-[120px]">
+<div class="grid grid-cols-2 md:grid-cols-3 gap-md lg:gap-lg">
+<!-- Unselected Card -->
+<button class="group relative flex flex-col items-center justify-center p-lg rounded-xl bg-surface-container border border-outline-variant hover:bg-surface-container-high transition-all duration-200 aspect-square text-center focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background" type="button">
+<span class="material-symbols-outlined text-[40px] text-on-surface-variant group-hover:text-primary transition-colors mb-sm" data-icon="ac_unit">ac_unit</span>
+<span class="font-label-md text-label-md text-on-surface">AC Repair</span>
+</button>
+<!-- Selected Card 1 -->
+<button class="group relative flex flex-col items-center justify-center p-lg rounded-xl bg-primary-container border-2 border-primary transition-all duration-200 aspect-square text-center overflow-hidden focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background shadow-[inset_0_0_20px_rgba(46,117,182,0.1)]" type="button">
+<div class="absolute top-sm right-sm bg-primary rounded-full w-6 h-6 flex items-center justify-center">
+<span class="material-symbols-outlined filled text-[16px] text-on-primary" data-icon="check">check</span>
+</div>
+<span class="material-symbols-outlined text-[40px] text-primary mb-sm" data-icon="troubleshoot">troubleshoot</span>
+<span class="font-label-md text-label-md text-on-primary-container">Diagnostics</span>
+</button>
+<!-- Selected Card 2 -->
+<button class="group relative flex flex-col items-center justify-center p-lg rounded-xl bg-primary-container border-2 border-primary transition-all duration-200 aspect-square text-center overflow-hidden focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background shadow-[inset_0_0_20px_rgba(46,117,182,0.1)]" type="button">
+<div class="absolute top-sm right-sm bg-primary rounded-full w-6 h-6 flex items-center justify-center">
+<span class="material-symbols-outlined filled text-[16px] text-on-primary" data-icon="check">check</span>
+</div>
+<span class="material-symbols-outlined text-[40px] text-primary mb-sm" data-icon="oil_barrel">oil_barrel</span>
+<span class="font-label-md text-label-md text-on-primary-container">Oil Change</span>
+</button>
+<!-- Unselected Card -->
+<button class="group relative flex flex-col items-center justify-center p-lg rounded-xl bg-surface-container border border-outline-variant hover:bg-surface-container-high transition-all duration-200 aspect-square text-center focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background" type="button">
+<span class="material-symbols-outlined text-[40px] text-on-surface-variant group-hover:text-primary transition-colors mb-sm" data-icon="tire_repair">tire_repair</span>
+<span class="font-label-md text-label-md text-on-surface">Tyres</span>
+</button>
+<!-- Unselected Card -->
+<button class="group relative flex flex-col items-center justify-center p-lg rounded-xl bg-surface-container border border-outline-variant hover:bg-surface-container-high transition-all duration-200 aspect-square text-center focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background" type="button">
+<span class="material-symbols-outlined text-[40px] text-on-surface-variant group-hover:text-primary transition-colors mb-sm" data-icon="battery_charging_full">battery_charging_full</span>
+<span class="font-label-md text-label-md text-on-surface">Battery</span>
+</button>
+<!-- Unselected Card -->
+<button class="group relative flex flex-col items-center justify-center p-lg rounded-xl bg-surface-container border border-outline-variant hover:bg-surface-container-high transition-all duration-200 aspect-square text-center focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background" type="button">
+<span class="material-symbols-outlined text-[40px] text-on-surface-variant group-hover:text-primary transition-colors mb-sm" data-icon="car_repair">car_repair</span>
+<span class="font-label-md text-label-md text-on-surface">Bodywork</span>
+</button>
+<!-- Unselected Card -->
+<button class="group relative flex flex-col items-center justify-center p-lg rounded-xl bg-surface-container border border-outline-variant hover:bg-surface-container-high transition-all duration-200 aspect-square text-center focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background" type="button">
+<span class="material-symbols-outlined text-[40px] text-on-surface-variant group-hover:text-primary transition-colors mb-sm" data-icon="settings">settings</span>
+<span class="font-label-md text-label-md text-on-surface">Transmission</span>
+</button>
+</div>
+</main>
+<!-- Fixed Bottom CTA -->
+<div class="fixed bottom-0 left-0 w-full bg-background/80 backdrop-blur-md border-t border-outline-variant p-margin-mobile md:p-margin-desktop z-40">
+<div class="max-w-4xl mx-auto flex items-center justify-between gap-md">
+<button class="hidden md:flex font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors items-center gap-xs px-md py-3 rounded-xl border border-transparent hover:border-outline-variant" type="button">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+                Back
+            </button>
+<button class="flex-1 md:flex-none md:min-w-[240px] bg-primary text-on-primary font-label-md text-label-md py-lg px-xl rounded-xl flex items-center justify-center gap-sm hover:bg-primary-fixed transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background ml-auto" type="button">
+                Complete Setup
+                <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+</body></html>

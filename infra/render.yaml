@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: garageiq-api
+    env: node
+    buildCommand: cd ../.. && pnpm install && pnpm --filter @garageiq/api build
+    startCommand: cd apps/api && node dist/main.js
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: REDIS_URL
+        sync: false
+      - key: JWT_ACCESS_SECRET
+        generateValue: true
+      - key: JWT_REFRESH_SECRET
+        generateValue: true
+
+  - type: worker
+    name: garageiq-worker
+    env: python
+    buildCommand: pip install -r apps/worker/requirements.txt
+    startCommand: cd apps/worker && celery -A src.celery_app worker -Q garage-ingestion,garage-enrichment --loglevel=info
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: REDIS_URL
+        sync: false
