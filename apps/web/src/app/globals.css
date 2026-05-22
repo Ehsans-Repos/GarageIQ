@@ -1,0 +1,136 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Material You tonal tokens ── */
+:root {
+  --surface: #faf9fc;
+  --surface-bright: #faf9fc;
+  --surface-dim: #dad9dd;
+  --surface-container-lowest: #ffffff;
+  --surface-container-low: #f4f3f7;
+  --surface-container: #eeedf1;
+  --surface-container-high: #e9e7eb;
+  --surface-container-highest: #e3e2e6;
+  --surface-variant: #e3e2e6;
+  --on-surface: #1a1c1e;
+  --on-surface-variant: #43474e;
+  --on-background: #1a1c1e;
+  --outline: #74777f;
+  --outline-variant: #c4c6cf;
+  --primary: #022448;
+  --on-primary: #ffffff;
+  --primary-container: #1e3a5f;
+  --on-primary-container: #8aa4cf;
+  --primary-fixed: #d5e3ff;
+  --primary-fixed-dim: #adc8f5;
+  --on-primary-fixed: #001c3b;
+  --on-primary-fixed-variant: #2d486d;
+  --inverse-primary: #adc8f5;
+  --secondary: #0b61a1;
+  --on-secondary: #ffffff;
+  --secondary-container: #7cbaff;
+  --on-secondary-container: #004a7d;
+  --secondary-fixed: #d1e4ff;
+  --secondary-fixed-dim: #9ecaff;
+  --on-secondary-fixed: #001d36;
+  --on-secondary-fixed-variant: #00497c;
+  --tertiary: #341f00;
+  --on-tertiary: #ffffff;
+  --tertiary-container: #503300;
+  --on-tertiary-container: #c69b5f;
+  --tertiary-fixed: #ffddb2;
+  --tertiary-fixed-dim: #edbf7f;
+  --on-tertiary-fixed: #291800;
+  --on-tertiary-fixed-variant: #60410c;
+  --error: #ba1a1a;
+  --on-error: #ffffff;
+  --error-container: #ffdad6;
+  --on-error-container: #93000a;
+  --inverse-surface: #2f3033;
+  --inverse-on-surface: #f1f0f4;
+  --surface-tint: #455f87;
+}
+
+[data-theme="dark"] {
+  --surface: #121316;
+  --surface-bright: #38393c;
+  --surface-dim: #121316;
+  --surface-container-lowest: #0d0e11;
+  --surface-container-low: #1a1c1e;
+  --surface-container: #1e2022;
+  --surface-container-high: #292a2d;
+  --surface-container-highest: #343538;
+  --surface-variant: #343538;
+  --on-surface: #e3e2e6;
+  --on-surface-variant: #c4c6cf;
+  --on-background: #e3e2e6;
+  --outline: #8e9199;
+  --outline-variant: #43474e;
+  --primary: #adc8f5;
+  --on-primary: #133155;
+  --primary-container: #1e3a5f;
+  --on-primary-container: #8aa4cf;
+  --primary-fixed: #d5e3ff;
+  --primary-fixed-dim: #adc8f5;
+  --on-primary-fixed: #001c3b;
+  --on-primary-fixed-variant: #2d486d;
+  --inverse-primary: #455f87;
+  --secondary: #9ecaff;
+  --on-secondary: #003258;
+  --secondary-container: #005c9b;
+  --on-secondary-container: #b2d4ff;
+  --secondary-fixed: #d1e4ff;
+  --secondary-fixed-dim: #9ecaff;
+  --on-secondary-fixed: #001d36;
+  --on-secondary-fixed-variant: #00497c;
+  --tertiary: #edbf7f;
+  --on-tertiary: #452b00;
+  --tertiary-container: #503300;
+  --on-tertiary-container: #c69b5f;
+  --tertiary-fixed: #ffddb2;
+  --tertiary-fixed-dim: #edbf7f;
+  --on-tertiary-fixed: #291800;
+  --on-tertiary-fixed-variant: #60410c;
+  --error: #ffb4ab;
+  --on-error: #690005;
+  --error-container: #93000a;
+  --on-error-container: #ffdad6;
+  --inverse-surface: #e3e2e6;
+  --inverse-on-surface: #2f3033;
+  --surface-tint: #adc8f5;
+}
+
+@layer base {
+  * { box-sizing: border-box; }
+  body {
+    background-color: var(--surface);
+    color: var(--on-surface);
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100dvh;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+.pb-safe { padding-bottom: env(safe-area-inset-bottom); }
+.card-shadow { box-shadow: 0px 4px 12px rgba(0,0,0,0.06); }
+[data-theme="dark"] .card-shadow { box-shadow: 0px 4px 12px rgba(0,0,0,0.3); }
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 24px;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  -webkit-font-smoothing: antialiased;
+}
