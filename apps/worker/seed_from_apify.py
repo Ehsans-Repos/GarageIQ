@@ -5,7 +5,7 @@ Usage:
   cd apps/worker
   python seed_from_apify.py
 """
-import time, uuid, re, datetime, json
+import os, time, uuid, re, datetime, json
 from decimal import Decimal
 from dotenv import load_dotenv
 
@@ -15,7 +15,7 @@ import requests
 from sqlalchemy import text
 from src.db import Garage, SessionLocal
 
-APIFY_TOKEN = "APIFY_TOKEN_REMOVED"
+APIFY_TOKEN = os.getenv("APIFY_TOKEN", "")
 ACTOR_ID    = "compass~crawler-google-places"
 APIFY_BASE  = "https://api.apify.com/v2"
 
