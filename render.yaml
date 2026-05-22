@@ -1,0 +1,90 @@
+services:
+  # NestJS API
+  - type: web
+    name: garageiq-api
+    runtime: node
+    region: singapore
+    plan: free
+    rootDir: apps/api
+    buildCommand: npm install && npm run build
+    startCommand: node dist/main
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 3001
+      - key: DATABASE_URL
+        sync: false
+      - key: DIRECT_URL
+        sync: false
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_ANON_KEY
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: SUPABASE_JWKS_URI
+        sync: false
+      - key: JWT_SECRET
+        sync: false
+      - key: JWT_ADMIN_SECRET
+        sync: false
+      - key: FRONTEND_URL
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: REDIS_URL
+        fromService:
+          name: garageiq-redis
+          type: redis
+          property: connectionString
+    healthCheckPath: /api/v1/health
+
+  # Python Celery Worker
+  - type: worker
+    name: garageiq-worker
+    runtime: python
+    region: singapore
+    plan: free
+    rootDir: apps/worker
+    buildCommand: pip install -r requirements.txt
+    startCommand: celery -A src.celery_app worker --loglevel=info --concurrency=2
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: REDIS_URL
+        fromService:
+          name: garageiq-redis
+          type: redis
+          property: connectionString
+
+  # Celery Beat Scheduler
+  - type: worker
+    name: garageiq-beat
+    runtime: python
+    region: singapore
+    plan: free
+    rootDir: apps/worker
+    buildCommand: pip install -r requirements.txt
+    startCommand: celery -A src.celery_app beat --loglevel=info
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: REDIS_URL
+        fromService:
+          name: garageiq-redis
+          type: redis
+          property: connectionString
+
+databases:
+  - name: garageiq-redis
+    type: redis
+    plan: free
+    region: singapore
+    maxmemoryPolicy: noeviction
